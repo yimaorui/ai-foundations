@@ -1,0 +1,74 @@
+{
+  "input": {
+    "tokens": [
+      "deep",
+      "learning",
+      "models",
+      "can",
+      "learn",
+      "complex",
+      "feature",
+      "representations",
+      "from",
+      "data"
+    ],
+    "shape": [
+      1,
+      10,
+      128
+    ]
+  },
+  "model": "MultiHeadAttention",
+  "embed_dim": 128,
+  "num_heads": 4,
+  "head_dim": 32,
+  "output_shape_correct": true,
+  "attention_shape_correct": true,
+  "row_sum_error": {
+    "max_abs_error": 1.1920928955078125e-07,
+    "mean_abs_error": 4.023313593393141e-08,
+    "row_sums_close_to_1": true
+  },
+  "parameters": 66048,
+  "ms_per_sample": 0.9804989999999947,
+  "head_difference": {
+    "n_pairs": 6,
+    "mean_abs_diff_min": 0.03621784597635269,
+    "mean_abs_diff_max": 0.04217778146266937,
+    "mean_abs_diff_avg": 0.03838152438402176,
+    "pairs": [
+      0.03793950006365776,
+      0.0410783626139164,
+      0.04217778146266937,
+      0.03621784597635269,
+      0.03664446249604225,
+      0.03623119369149208
+    ]
+  },
+  "top_attention_positions": [
+    {
+      "head": 1,
+      "query": "data",
+      "key": "models",
+      "weight": 0.2369430661201477
+    },
+    {
+      "head": 2,
+      "query": "representations",
+      "key": "from",
+      "weight": 0.21241071820259094
+    },
+    {
+      "head": 3,
+      "query": "data",
+      "key": "from",
+      "weight": 0.20484496653079987
+    },
+    {
+      "head": 4,
+      "query": "deep",
+      "key": "data",
+      "weight": 0.2622443437576294
+    }
+  ]
+}

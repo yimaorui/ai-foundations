@@ -1,0 +1,14 @@
+﻿metric,value
+output_shape_correct,True
+attention_shape_correct,True
+row_sum_max_abs_error,1.1920928955078125e-07
+row_sum_mean_abs_error,4.023313593393141e-08
+row_sums_close_to_1,True
+parameters,66048
+ms_per_sample,0.9804989999999947
+head_pair_mean_abs_diff_1,0.03793950006365776
+head_pair_mean_abs_diff_2,0.0410783626139164
+head_pair_mean_abs_diff_3,0.04217778146266937
+head_pair_mean_abs_diff_4,0.03621784597635269
+head_pair_mean_abs_diff_5,0.03664446249604225
+head_pair_mean_abs_diff_6,0.03623119369149208
