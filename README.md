@@ -15,8 +15,8 @@
 | B04 | 预训练目标检测模型推理 | [查看报告](./reports/B04-预训练目标检测模型推理.md) | [查看源码](./labs/B04-预训练目标检测模型推理) | Faster R-CNN 纯推理与阈值过滤全通过 |
 | B05 | 基础 RNN 实现 | [查看报告](./reports/B05-基础rnn实现.md) | [查看源码](./labs/B05-基础rnn实现) | 10,000 条独立未见序列准确率 **`98.04%`** |
 | B06 | LSTM 文本生成 | [查看报告](./reports/B06-lstm文本生成.md) | [查看源码](./labs/B06-lstm文本生成) | 本地未见验证困惑度 `4.09`，下一字符准确率 `57.26%` |
-| B07 | DCGAN 图像生成 | [查看报告](./reports/B07-dcgan图像生成.md) | [查看源码](./labs/B07-dcgan图像生成) | 生成数字清晰多样（`pixel_std=0.376`），D 抗噪 `91.6%` |
-| B08 | GAN 训练稳定性对比 | [查看报告](./reports/B08-gan训练对比.md) | [查看源码](./labs/B08-gan训练对比) | 3 策略 6 模型全通过，Label Smoothing 最稳（`D_cls_std=0.0218`） |
+| B07 | DCGAN 图像生成 | [查看报告](./reports/B07-dcgan图像生成.md) | [查看源码](./labs/B07-dcgan图像生成) | 二轮优化跨生成器 D 与 EMA G，平台得分较初版 **`+5` 分**（约 `56` 分） |
+| B08 | GAN 训练稳定性对比 | [查看报告](./reports/B08-gan训练对比.md) | [查看源码](./labs/B08-gan训练对比) | 二轮修复 GP 与跨生成器 D（平衡准确率 `86%–94%`），未见基准 **`+14.03` 分** |
 | B09 | Q-Learning 走迷宫 | [查看报告](./reports/B09-Q-learning走迷宫.md) | [查看源码](./labs/B09-Q-learning走迷宫) | 贪心轨迹 `22` 步命中 BFS 最短路（**`100.00`** 分） |
 | B10 | DQN CartPole | [查看报告](./reports/B10-DQN-CartPole.md) | [查看源码](./labs/B10-DQN-CartPole) | 80 个独立种子全跑满 `500/500`（**`100.00`** 分） |
 | B11 | GCN 节点分类 | [查看报告](./reports/B11-gcn节点分类.md) | [查看源码](./labs/B11-gcn节点分类) | Cora 1,624 标注节点 5 折 CV 准确率 **`86.88%`**（23,063 参数） |

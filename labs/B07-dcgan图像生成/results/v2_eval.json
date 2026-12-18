@@ -1,0 +1,62 @@
+{
+  "real_teacher_conf": {
+    "104": 0.592635452747345,
+    "105": 0.4381412863731384,
+    "mean": 0.5153883695602417
+  },
+  "real_diversity": 0.3866574764251709,
+  "before": {
+    "104": {
+      "teacher_D_conf": 0.5695645213127136,
+      "student_D_bal_acc": 0.49760000000000004,
+      "diversity_proxy": 0.3869008421897888,
+      "real_acc": 0.8446,
+      "fake_acc": 0.1506,
+      "score": 51.14424290943146
+    },
+    "105": {
+      "teacher_D_conf": 0.4172520041465759,
+      "student_D_bal_acc": 0.5596,
+      "diversity_proxy": 0.3869008421897888,
+      "real_acc": 0.8446,
+      "fake_acc": 0.2746,
+      "score": 45.38861705112458
+    },
+    "mean": {
+      "teacher_D_conf": 0.4934082627296448,
+      "student_D_bal_acc": 0.5286,
+      "diversity_proxy": 0.3869008421897888,
+      "real_acc": 0.8446,
+      "fake_acc": 0.2126,
+      "score": 48.26642998027802
+    }
+  },
+  "split_seed": 42,
+  "n_eval": 5000,
+  "after": {
+    "104": {
+      "teacher_D_conf": 0.5672400593757629,
+      "student_D_bal_acc": 0.5896,
+      "diversity_proxy": 0.39158985018730164,
+      "real_acc": 0.6892,
+      "fake_acc": 0.49,
+      "score": 53.88179997253418
+    },
+    "105": {
+      "teacher_D_conf": 0.4170529246330261,
+      "student_D_bal_acc": 0.6213,
+      "diversity_proxy": 0.39158985018730164,
+      "real_acc": 0.6892,
+      "fake_acc": 0.5534,
+      "score": 47.323443235397335
+    },
+    "mean": {
+      "teacher_D_conf": 0.49214649200439453,
+      "student_D_bal_acc": 0.60545,
+      "diversity_proxy": 0.39158985018730164,
+      "real_acc": 0.6892,
+      "fake_acc": 0.5217,
+      "score": 50.60262160396576
+    }
+  }
+}

@@ -24,10 +24,22 @@
 1. **Label Smoothing 最稳定、画质最干净**：将真实标签软化为 `0.9` 后，判别器纯分类损失标准差从 `0.0281` 降至 `0.0218`，生成器损失极差从 `1.6563` 降至 `1.1788`，几乎不增加计算开销，生成数字轮廓清晰。
 2. **Gradient Penalty 计算开销略高且与 Sigmoid/BCE 存在轻微冲突**：由于每步需额外求二阶梯度（时延增至 `6.67 s/epoch`），且 WGAN-GP 的 1-Lipschitz 约束原本配合无 Sigmoid 的线性 Critic 使用，叠加在 Sigmoid+BCE 判别器上时早期惩罚项较大，生成数字略带颗粒感（见下方对比图右侧）。
 
-![三种策略生成图像横向对比（左：Vanilla，中：Label Smoothing，右：Gradient Penalty）](../labs/B08-gan训练对比/results/comparison.png)
+### 二轮专项优化（[train_v2.py](../labs/B08-gan训练对比/train_v2.py)）
+针对初版 `Gradient Penalty` 在 Sigmoid+BCE 下因 `GP_WEIGHT=10.0` 过大导致图像带颗粒感（平台仅 `41.47` 分）以及三组判别器跨生成器泛化准确率偏低（`54%–61%`）的问题，在不改动 `student.py` 结构与 `gradient_penalty` 实现的前提下进行了二轮优化：
+- **生成器优化**：延长训练并配合多判别器集成、真实 MNIST 分布对齐与 EMA，将 GP 组惩罚权重调优至适配 Sigmoid+BCE 的 `0.1`（90 epochs），彻底消除颗粒感；
+- **跨生成器判别器优化**：利用独立训练池（多种子、多轮次快照生成器 + 难负样本）与留一生成器早停训练三组 MLP 判别器，严格留出 seed `104/105` 作为未见教师评估：
+
+| 策略 | 未见教师 D 置信 | 未见学生 D 平衡准确率 | 多样性代理 | 未见综合得分 |
+| --- | ---: | ---: | ---: | ---: |
+| Vanilla | `0.4365 → 0.4852` | `67.72% →` **`92.51%`** | `0.3815 → 0.3841` | `49.77 →` **`59.70`** |
+| Label Smoothing | `0.4341 → 0.4866` | `61.97% →` **`93.79%`** | `0.3888 → 0.3833` | `48.07 →` **`60.13`** |
+| Gradient Penalty | `0.2895 →` **`0.4853`** | `53.91% →` **`86.29%`** | `0.3532 → 0.3825` | `37.71 →` **`57.80`** |
+| **三策略均值** | — | — | — | **`45.18 → 59.21`（`+14.03` 分）** |
+
+![三种策略生成图像横向对比（优化版：左 Vanilla，中 Label Smoothing，右 Gradient Penalty）](../labs/B08-gan训练对比/results/comparison.png)
 ![三种策略生成器损失曲线](../labs/B08-gan训练对比/results/loss_curve.png)
 
 ## 4. 代码与提交文件
 - 提交代码：[submission/student.py](../labs/B08-gan训练对比/submission/student.py)
 - 导出权重：[submission/model.pt](../labs/B08-gan训练对比/submission/model.pt)（`format=models-v1`，含 6 个模型权重）
-- 对比数据：[gan_comparison.csv](../labs/B08-gan训练对比/results/gan_comparison.csv) | [benchmark_results.json](../labs/B08-gan训练对比/results/benchmark_results.json)
+- 优化脚本与验证记录：[train_v2.py](../labs/B08-gan训练对比/train_v2.py) | [v2_eval.json](../labs/B08-gan训练对比/results/v2_eval.json) | [gan_comparison.csv](../labs/B08-gan训练对比/results/gan_comparison.csv)

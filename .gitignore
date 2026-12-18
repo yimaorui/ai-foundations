@@ -12,6 +12,7 @@ __pycache__/
 **/data/images/
 **/data/AGNews/*.csv
 **/results/*.pth
+**/results/v2/
 **/results/epoch_*.png
 **/runs/
 labs/B17-预训练bert微调/submission/model.pt
