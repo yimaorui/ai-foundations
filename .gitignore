@@ -7,13 +7,14 @@ __pycache__/
 *.zip
 *.docx
 
-# 较大的离线数据集缓存与中间训练权重（保留 submission/model.pt 与结果图表）
+# 较大的离线数据集缓存与中间训练权重（保留常规 submission/model.pt 与结果图表；B17 BERT 权重约 438MB 超过 GitHub 100MB 限制仅本地保留）
 **/data/*.npz
 **/data/images/
 **/data/AGNews/*.csv
 **/results/*.pth
 **/results/epoch_*.png
 **/runs/
+labs/B17-预训练bert微调/submission/model.pt
 *.log
 
 # 模板重复下载副本

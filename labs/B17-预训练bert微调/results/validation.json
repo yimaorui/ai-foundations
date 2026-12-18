@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "train_size": 108000,
+  "val_size": 12000,
+  "text_overlap": 0,
+  "baseline": {
+    "correct": 10797,
+    "total": 12000,
+    "accuracy_pct": 89.975
+  },
+  "full": {
+    "1": {
+      "correct": 11305,
+      "total": 12000,
+      "accuracy_pct": 94.20833333333333
+    },
+    "2": {
+      "correct": 11370,
+      "total": 12000,
+      "accuracy_pct": 94.75
+    },
+    "3": {
+      "correct": 11381,
+      "total": 12000,
+      "accuracy_pct": 94.84166666666667
+    }
+  },
+  "best_epochs": 3
+}

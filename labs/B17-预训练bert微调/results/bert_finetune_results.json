@@ -1,0 +1,20 @@
+{
+  "model": "BertClassifier (bert-base-uncased)",
+  "train_samples": 4000,
+  "test_samples": 1000,
+  "epochs": 2,
+  "batch_size": 16,
+  "lr": 2e-05,
+  "max_len": 128,
+  "test_accuracy": 88.1,
+  "parameters": 109485316,
+  "ms_per_sample": 6.418235799999992,
+  "loss_history": [
+    0.5294117131829261,
+    0.24906938851624727
+  ],
+  "acc_history": [
+    88.0,
+    88.1
+  ]
+}
