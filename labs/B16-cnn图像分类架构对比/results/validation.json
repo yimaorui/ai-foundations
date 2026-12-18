@@ -1,0 +1,23 @@
+{
+  "LeNet": {
+    "baseline_correct": 970,
+    "optimized_correct": 990,
+    "total": 1000,
+    "optimized_lr": 0.0015,
+    "use_optimized": true
+  },
+  "AlexNetMini": {
+    "baseline_correct": 974,
+    "optimized_correct": 997,
+    "total": 1000,
+    "optimized_lr": 0.0015,
+    "use_optimized": true
+  },
+  "VGGNetMini": {
+    "baseline_correct": 975,
+    "optimized_correct": 996,
+    "total": 1000,
+    "optimized_lr": 0.0015,
+    "use_optimized": true
+  }
+}
