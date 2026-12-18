@@ -1,0 +1,12 @@
+﻿metric,value
+test_accuracy,0.904
+best_test_accuracy,0.904
+final_loss,0.3063
+min_loss,0.3063
+parameters,5682180
+vocab_size,42254
+ms_per_sample,0.0558
+train_seconds,25.92
+pass_threshold_85,True
+good_threshold_90,True
+epochs,2

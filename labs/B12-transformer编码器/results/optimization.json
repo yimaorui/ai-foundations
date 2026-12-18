@@ -1,0 +1,154 @@
+{
+  "seed": 42,
+  "batch": 256,
+  "vocab_size": 42254,
+  "parameters": 5682180,
+  "train": 108000,
+  "validation": 12000,
+  "trials": [
+    {
+      "recipe": "baseline",
+      "epoch": 1,
+      "loss": 0.5946015625,
+      "lr": 0.001,
+      "correct": 10404,
+      "accuracy": 0.867
+    },
+    {
+      "recipe": "baseline",
+      "epoch": 2,
+      "loss": 0.3130981264467593,
+      "lr": 0.001,
+      "correct": 10695,
+      "accuracy": 0.89125
+    },
+    {
+      "recipe": "baseline",
+      "epoch": 3,
+      "loss": 0.24147142650462963,
+      "lr": 0.001,
+      "correct": 10758,
+      "accuracy": 0.8965
+    },
+    {
+      "recipe": "baseline",
+      "epoch": 4,
+      "loss": 0.1921444046585648,
+      "lr": 0.001,
+      "correct": 10750,
+      "accuracy": 0.8958333333333334
+    },
+    {
+      "recipe": "baseline",
+      "epoch": 5,
+      "loss": 0.1522906177662037,
+      "lr": 0.001,
+      "correct": 10761,
+      "accuracy": 0.89675
+    },
+    {
+      "recipe": "baseline",
+      "epoch": 6,
+      "loss": 0.12090343786168982,
+      "lr": 0.001,
+      "correct": 10729,
+      "accuracy": 0.8940833333333333
+    },
+    {
+      "recipe": "baseline",
+      "epoch": 7,
+      "loss": 0.09411772099247685,
+      "lr": 0.001,
+      "correct": 10728,
+      "accuracy": 0.894
+    },
+    {
+      "recipe": "baseline",
+      "epoch": 8,
+      "loss": 0.07476603642216435,
+      "lr": 0.001,
+      "correct": 10749,
+      "accuracy": 0.89575
+    },
+    {
+      "recipe": "regularized",
+      "epoch": 1,
+      "loss": 0.509203125,
+      "lr": 0.002,
+      "correct": 11008,
+      "accuracy": 0.9173333333333333
+    },
+    {
+      "recipe": "regularized",
+      "epoch": 2,
+      "loss": 0.35190321180555556,
+      "lr": 0.0019276855558857224,
+      "correct": 10996,
+      "accuracy": 0.9163333333333333
+    },
+    {
+      "recipe": "regularized",
+      "epoch": 3,
+      "loss": 0.3146066623263889,
+      "lr": 0.0017217514421272201,
+      "correct": 10964,
+      "accuracy": 0.9136666666666666
+    },
+    {
+      "recipe": "regularized",
+      "epoch": 4,
+      "loss": 0.2880316478587963,
+      "lr": 0.0014135492607468354,
+      "correct": 10935,
+      "accuracy": 0.91125
+    },
+    {
+      "recipe": "regularized",
+      "epoch": 5,
+      "loss": 0.26824256727430557,
+      "lr": 0.00105,
+      "correct": 10855,
+      "accuracy": 0.9045833333333333
+    },
+    {
+      "recipe": "regularized",
+      "epoch": 6,
+      "loss": 0.25353153935185185,
+      "lr": 0.0006864507392531648,
+      "correct": 10911,
+      "accuracy": 0.90925
+    },
+    {
+      "recipe": "regularized",
+      "epoch": 7,
+      "loss": 0.24138691767939816,
+      "lr": 0.0003782485578727799,
+      "correct": 10895,
+      "accuracy": 0.9079166666666667
+    },
+    {
+      "recipe": "regularized",
+      "epoch": 8,
+      "loss": 0.23498345269097223,
+      "lr": 0.0001723144441142776,
+      "correct": 10867,
+      "accuracy": 0.9055833333333333
+    }
+  ],
+  "best": {
+    "recipe": "regularized",
+    "epoch": 1,
+    "loss": 0.509203125,
+    "lr": 0.002,
+    "correct": 11008,
+    "accuracy": 0.9173333333333333
+  },
+  "refit": [
+    {
+      "recipe": "regularized",
+      "epoch": 1,
+      "loss": 0.4937186848958333,
+      "lr": 0.002
+    }
+  ]
+}

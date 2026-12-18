@@ -10,8 +10,10 @@ __pycache__/
 # 较大的离线数据集缓存与中间训练权重（保留 submission/model.pt 与结果图表）
 **/data/*.npz
 **/data/images/
+**/data/AGNews/*.csv
 **/results/*.pth
 **/results/epoch_*.png
+*.log
 
 # 模板重复下载副本
 * (*).py
