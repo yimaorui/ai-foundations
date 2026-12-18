@@ -1,0 +1,12 @@
+{
+  "model": "FeedForwardNN",
+  "test_accuracy": 100.0,
+  "parameters": 243,
+  "ms_per_sample": 1.705458333333354,
+  "class_accuracies": {
+    "Setosa": 100.0,
+    "Versicolor": 100.0,
+    "Virginica": 100.0
+  },
+  "efficiency_index": 241297.3836426284
+}

@@ -1,0 +1,5 @@
+﻿activation,max_err_f,max_err_g,max_err_f<1e-4,max_err_g<1e-4
+Sigmoid,0.000e+00,8.382e-08,True,True
+Tanh,1.192e-07,1.639e-07,True,True
+ReLU,0.000e+00,0.000e+00,True,True
+LeakyReLU,0.000e+00,0.000e+00,True,True

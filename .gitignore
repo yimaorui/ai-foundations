@@ -1,0 +1,18 @@
+# Python & IDE
+__pycache__/
+*.py[cod]
+.vscode/
+
+# 原始实验包与课程通知文档（不上传公开仓库）
+*.zip
+*.docx
+
+# 较大的离线数据集缓存与中间训练权重（保留 submission/model.pt 与结果图表）
+**/data/*.npz
+**/data/images/
+**/results/*.pth
+**/results/epoch_*.png
+
+# 模板重复下载副本
+* (*).py
+* (*).md

@@ -1,0 +1,2 @@
+﻿model,parameters,test_accuracy,ms_per_sample,efficiency_index
+FeedForwardNN,243,100.0,1.705458333333354,241297.3836426284

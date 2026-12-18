@@ -1,0 +1,15 @@
+平台本地实验资料
+
+正式评分测试集、测试标签和后台参考答案未公开。
+本包 test 命名文件是从训练集抽取的本地自测数据，其指标不代表平台正式评分。
+GCN仅label_mask为真的训练节点含有效标签，其余标签为占位0；本地validation/test指标不具评分意义。
+LSTM只提供原正式划分的训练文本块，可在本地再划分验证。
+
+[
+  {
+    "path": "data/tiny_shakespeare.txt",
+    "action": "retain-original-training-blocks-only",
+    "seed": 42,
+    "blockSize": 1000
+  }
+]

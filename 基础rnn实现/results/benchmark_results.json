@@ -1,0 +1,7 @@
+{
+  "model": "RNNClassifier",
+  "test_accuracy": 90.3,
+  "parameters": 4418,
+  "ms_per_sample": 0.03502499999999742,
+  "efficiency_index": 583557.8221467409
+}

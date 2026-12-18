@@ -1,0 +1,32 @@
+{
+  "benchmark": "激活函数对比可视化",
+  "input_range": [
+    -5.0,
+    5.0
+  ],
+  "leaky_relu_alpha": 0.01,
+  "check_points": 1001,
+  "overall_max_err_f": 1.1920928955078125e-07,
+  "overall_max_err_g": 1.6391277313232422e-07,
+  "tolerance": 0.0001,
+  "numerical_correct": true,
+  "runtime_seconds": 2.4054485999999997,
+  "per_activation": {
+    "Sigmoid": {
+      "max_err_f": 0.0,
+      "max_err_g": 8.381903171539307e-08
+    },
+    "Tanh": {
+      "max_err_f": 1.1920928955078125e-07,
+      "max_err_g": 1.6391277313232422e-07
+    },
+    "ReLU": {
+      "max_err_f": 0.0,
+      "max_err_g": 0.0
+    },
+    "LeakyReLU": {
+      "max_err_f": 0.0,
+      "max_err_g": 0.0
+    }
+  }
+}

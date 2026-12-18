@@ -1,0 +1,2 @@
+﻿model,parameters,test_accuracy,ms_per_sample,efficiency_index
+LeNet,61706,99.1,0.11474309999999832,13996.507482927167
