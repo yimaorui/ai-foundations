@@ -1,0 +1,4 @@
+﻿method,final_g_loss,final_d_loss,g_loss_std,d_loss_std,d_cls_loss_std,g_loss_range,d_loss_range,d_cls_loss_range,ms_per_epoch
+Vanilla,0.7903,0.6645,0.2487,0.0281,0.0281,1.6563,0.1103,0.1103,5333.1
+Label Smoothing,0.8259,0.6656,0.2004,0.0218,0.0218,1.1788,0.0814,0.0814,5048.3
+Gradient Penalty,0.7737,1.1472,0.5534,1.2718,0.1257,4.2856,6.0962,0.5912,6671.3
