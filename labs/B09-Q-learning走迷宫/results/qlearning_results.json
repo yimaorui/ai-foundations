@@ -1,0 +1,37 @@
+{
+  "experiment": "Q-Learning走迷宫",
+  "config": {
+    "maze_size": [
+      12,
+      12
+    ],
+    "episodes": 2000,
+    "max_steps": 200,
+    "learning_rate": 0.1,
+    "discount_factor": 0.95,
+    "epsilon": 1.0,
+    "epsilon_min": 0.05,
+    "epsilon_decay": 0.995,
+    "seed": 42
+  },
+  "metrics": {
+    "episodes": 2000,
+    "max_steps": 200,
+    "final_epsilon": 0.05,
+    "success_rate_last100_pct": 100.0,
+    "success_rate_overall_pct": 97.6,
+    "mean_reward_last100": 75.78,
+    "mean_reward_first100": -349.86,
+    "mean_steps_last100": 23.14,
+    "mean_steps_first100": 154.5,
+    "mean_steps_success_last100": 23.14,
+    "greedy_path_success": true,
+    "greedy_path_length": 22,
+    "best_path_length": 22,
+    "q_table_shape": [
+      144,
+      4
+    ],
+    "q_table_nonzero": 336
+  }
+}
