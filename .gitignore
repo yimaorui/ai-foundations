@@ -13,6 +13,7 @@ __pycache__/
 **/data/AGNews/*.csv
 **/results/*.pth
 **/results/epoch_*.png
+**/runs/
 *.log
 
 # 模板重复下载副本

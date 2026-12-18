@@ -1,0 +1,38 @@
+{
+  "model": "CNN",
+  "train_size": 8000,
+  "test_size": 2000,
+  "epochs": 10,
+  "batch_size": 64,
+  "lr": 0.001,
+  "test_accuracy": 99.6,
+  "parameters": 206922,
+  "ms_per_sample": 0.023407000000002398,
+  "tensorboard_log_dir": "F:\\人工智能导论\\labs\\B14-pytorch训练与tensorboard\\runs\\mnist_tensorboard",
+  "tensorboard_events_files": 1,
+  "tensorboard_log_complete": true,
+  "loss_history": [
+    0.5823341759443283,
+    0.1632713356912136,
+    0.10238019514083863,
+    0.07212315217405557,
+    0.05524225064739585,
+    0.044465369479730725,
+    0.03168048786278814,
+    0.021934227063786237,
+    0.01716542799444869,
+    0.015471715225372464
+  ],
+  "acc_history": [
+    95.2,
+    96.7,
+    97.9,
+    98.7,
+    98.6,
+    99.3,
+    99.0,
+    99.8,
+    99.5,
+    99.6
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "seed": 42,
+  "validation_accuracy": {
+    "baseline": 0.976,
+    "optimized": 0.991,
+    "optimized_dropout": 0.992
+  },
+  "winner": "optimized_dropout"
+}
