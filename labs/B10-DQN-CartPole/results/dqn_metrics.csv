@@ -1,0 +1,12 @@
+﻿metric,value
+avg_eval_reward,317.95
+max_eval_reward,436.0
+min_eval_reward,215.0
+success_ratio_pct,100.0
+eval_episodes,20
+train_mean_reward_last100,255.99
+train_mean_reward_last50,283.74
+parameters,17410
+ms_per_step,0.152
+learned_effective_policy,True
+good_control,False

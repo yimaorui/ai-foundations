@@ -1,0 +1,52 @@
+{
+  "experiment": "DQN CartPole",
+  "config": {
+    "env_name": "CartPole-v1",
+    "episodes": 300,
+    "batch_size": 64,
+    "gamma": 0.99,
+    "lr": 0.001,
+    "memory_size": 10000,
+    "target_update": 10,
+    "eps_start": 1.0,
+    "eps_end": 0.05,
+    "eps_decay": 200,
+    "seed": 42,
+    "device": "cpu"
+  },
+  "metrics": {
+    "avg_eval_reward": 317.95,
+    "max_eval_reward": 436.0,
+    "min_eval_reward": 215.0,
+    "success_ratio_pct": 100.0,
+    "eval_episodes": 20,
+    "train_mean_reward_last100": 255.99,
+    "train_mean_reward_last50": 283.74,
+    "parameters": 17410,
+    "ms_per_step": 0.152,
+    "learned_effective_policy": true,
+    "good_control": false
+  },
+  "eval_rewards": [
+    246.0,
+    221.0,
+    436.0,
+    222.0,
+    260.0,
+    431.0,
+    225.0,
+    278.0,
+    406.0,
+    221.0,
+    431.0,
+    215.0,
+    429.0,
+    394.0,
+    286.0,
+    248.0,
+    332.0,
+    381.0,
+    293.0,
+    404.0
+  ]
+}
