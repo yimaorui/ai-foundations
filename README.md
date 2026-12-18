@@ -5,7 +5,7 @@
 - **开源实验报告**统一存放在 [`reports/`](./reports) 目录，每道题单独成篇；
 - **实验代码与资源包**统一存放在 [`labs/`](./labs) 目录，与报告完全分离。
 
-## 已完成题目一览（B01 – B14）
+## 已完成题目一览（B01 – B15）
 
 | 编号 | 题目名称 | 独立实验报告 | 代码与资源包 | 关键验证指标 |
 | --- | --- | --- | --- | --- |
@@ -23,6 +23,7 @@
 | B12 | Transformer 编码器 | [查看报告](./reports/B12-transformer编码器.md) | [查看源码](./labs/B12-transformer编码器) | AG News 12k 未见验证 **`91.73%`**（较基线 +2.06%） |
 | B13 | 多头注意力可视化 | [查看报告](./reports/B13-多头注意力可视化.md) | [查看源码](./labs/B13-多头注意力可视化) | 5 组形状数值与行和校验全通过（最大误差 `2.84e-7`） |
 | B14 | PyTorch 训练与 TensorBoard | [查看报告](./reports/B14-pytorch训练与tensorboard.md) | [查看源码](./labs/B14-pytorch训练与tensorboard) | TB 5 类日志齐全，MNIST 未见验证 **`99.20%`**（+1.60%） |
+| B15 | 数据增强对比 | [查看报告](./reports/B15-数据增强对比.md) | [查看源码](./labs/B15-数据增强对比) | 未见验证 baseline `98.30%` / augmented `98.90%`（均值 **`98.60%`**） |
 
 ## 仓库目录结构
 
@@ -43,7 +44,8 @@
 │   ├── B11-gcn节点分类.md
 │   ├── B12-transformer编码器.md
 │   ├── B13-多头注意力可视化.md
-│   └── B14-pytorch训练与tensorboard.md
+│   ├── B14-pytorch训练与tensorboard.md
+│   └── B15-数据增强对比.md
 └── labs/            # 各题目代码、导出权重与本地结果（与报告解耦）
     ├── B01-前馈神经网络实践/
     ├── B02-激活函数对比可视化/
@@ -58,7 +60,8 @@
     ├── B11-gcn节点分类/
     ├── B12-transformer编码器/
     ├── B13-多头注意力可视化/
-    └── B14-pytorch训练与tensorboard/
+    ├── B14-pytorch训练与tensorboard/
+    └── B15-数据增强对比/
 ```
 
 ## 运行环境

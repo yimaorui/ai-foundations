@@ -1,0 +1,6 @@
+{
+  "vanilla": 0.975,
+  "baseline": 0.983,
+  "augmented": 0.989,
+  "mean": 0.986
+}

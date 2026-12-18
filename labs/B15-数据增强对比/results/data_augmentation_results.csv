@@ -1,0 +1,14 @@
+﻿metric,baseline,augmented
+test_accuracy,98.20,98.30
+parameters,61706,61706
+ms_per_sample,0.1137,0.0280
+class_0_accuracy,100.00,98.35
+class_1_accuracy,100.00,98.08
+class_2_accuracy,98.95,100.00
+class_3_accuracy,100.00,97.35
+class_4_accuracy,100.00,98.98
+class_5_accuracy,96.63,97.75
+class_6_accuracy,100.00,100.00
+class_7_accuracy,98.17,98.17
+class_8_accuracy,98.84,95.35
+class_9_accuracy,88.42,98.95
