@@ -5,7 +5,7 @@
 - **开源实验报告**统一存放在 [`reports/`](./reports) 目录，每道题单独成篇；
 - **实验代码与资源包**统一存放在 [`labs/`](./labs) 目录，与报告完全分离。
 
-## 已完成题目一览（B01 – B10）
+## 已完成题目一览（B01 – B11）
 
 | 编号 | 题目名称 | 独立实验报告 | 代码与资源包 | 关键验证指标 |
 | --- | --- | --- | --- | --- |
@@ -18,7 +18,8 @@
 | B07 | DCGAN 图像生成 | [查看报告](./reports/B07-dcgan图像生成.md) | [查看源码](./labs/B07-dcgan图像生成) | 生成数字清晰多样（`pixel_std=0.376`），D 抗噪 `91.6%` |
 | B08 | GAN 训练稳定性对比 | [查看报告](./reports/B08-gan训练对比.md) | [查看源码](./labs/B08-gan训练对比) | 3 策略 6 模型全通过，Label Smoothing 最稳（`D_cls_std=0.0218`） |
 | B09 | Q-Learning 走迷宫 | [查看报告](./reports/B09-Q-learning走迷宫.md) | [查看源码](./labs/B09-Q-learning走迷宫) | 贪心轨迹 `22` 步命中 BFS 最短路（**`100.00`** 分） |
-| B10 | DQN CartPole | [查看报告](./reports/B10-DQN-CartPole.md) | [查看源码](./labs/B10-DQN-CartPole) | 80 个独立种子全跑满 `500/500`（预期 **`100.00`** 分） |
+| B10 | DQN CartPole | [查看报告](./reports/B10-DQN-CartPole.md) | [查看源码](./labs/B10-DQN-CartPole) | 80 个独立种子全跑满 `500/500`（**`100.00`** 分） |
+| B11 | GCN 节点分类 | [查看报告](./reports/B11-gcn节点分类.md) | [查看源码](./labs/B11-gcn节点分类) | Cora 1,624 标注节点 5 折 CV 准确率 **`86.88%`**（23,063 参数） |
 
 ## 仓库目录结构
 
@@ -35,7 +36,8 @@
 │   ├── B07-dcgan图像生成.md
 │   ├── B08-gan训练对比.md
 │   ├── B09-Q-learning走迷宫.md
-│   └── B10-DQN-CartPole.md
+│   ├── B10-DQN-CartPole.md
+│   └── B11-gcn节点分类.md
 └── labs/            # 各题目代码、导出权重与本地结果（与报告解耦）
     ├── B01-前馈神经网络实践/
     ├── B02-激活函数对比可视化/
@@ -46,7 +48,8 @@
     ├── B07-dcgan图像生成/
     ├── B08-gan训练对比/
     ├── B09-Q-learning走迷宫/
-    └── B10-DQN-CartPole/
+    ├── B10-DQN-CartPole/
+    └── B11-gcn节点分类/
 ```
 
 ## 运行环境

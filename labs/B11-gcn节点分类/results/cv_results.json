@@ -1,0 +1,97 @@
+{
+  "fold_sizes": [
+    325,
+    325,
+    325,
+    325,
+    324
+  ],
+  "scores": {
+    "baseline": {
+      "recipe": {
+        "lr": 0.01,
+        "weight_decay": 0.0005,
+        "epochs": 200,
+        "cosine": false,
+        "smoothing": 0.0
+      },
+      "correct": [
+        284,
+        273,
+        281,
+        290,
+        283
+      ],
+      "accuracy": 0.8688423645320197
+    },
+    "cosine": {
+      "recipe": {
+        "lr": 0.02,
+        "weight_decay": 0.0005,
+        "epochs": 200,
+        "cosine": true,
+        "smoothing": 0.0
+      },
+      "correct": [
+        283,
+        271,
+        279,
+        289,
+        282
+      ],
+      "accuracy": 0.8645320197044335
+    },
+    "light_decay": {
+      "recipe": {
+        "lr": 0.015,
+        "weight_decay": 0.0001,
+        "epochs": 250,
+        "cosine": true,
+        "smoothing": 0.0
+      },
+      "correct": [
+        278,
+        272,
+        275,
+        285,
+        278
+      ],
+      "accuracy": 0.854679802955665
+    },
+    "smooth": {
+      "recipe": {
+        "lr": 0.02,
+        "weight_decay": 0.0002,
+        "epochs": 200,
+        "cosine": true,
+        "smoothing": 0.05
+      },
+      "correct": [
+        283,
+        273,
+        274,
+        285,
+        280
+      ],
+      "accuracy": 0.8589901477832512
+    },
+    "strong_decay": {
+      "recipe": {
+        "lr": 0.015,
+        "weight_decay": 0.001,
+        "epochs": 150,
+        "cosine": true,
+        "smoothing": 0.0
+      },
+      "correct": [
+        283,
+        276,
+        281,
+        287,
+        281
+      ],
+      "accuracy": 0.8669950738916257
+    }
+  },
+  "selected": "baseline"
+}
